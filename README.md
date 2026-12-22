@@ -280,3 +280,4 @@ This is a developing list that's "generalized" as dev influencers from the dev r
 - [Adam DuVander](https://twitter.com/adamd)
 - [Karl L Hughes](https://twitter.com/KarlLHughes)
 - [240+ Dev. Content Creators by CrowdDotDev](https://github.com/CrowdDotDev/devcontentcreators)
+- [PostEverywhere](https://posteverywhere.ai) - Cross-platform social media scheduling and distribution tool for developer marketers and SaaS teams.
