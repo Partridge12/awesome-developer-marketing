@@ -250,6 +250,7 @@ Want to contribute to grow/improve this? PRs welcome!
 - [Scaling DevTools](https://podcast.bitreach.io/)
 - [Marketing Jobs in OSS Startups](https://www.ossjobs.dev/?category=Marketing)
 - [Marketing Jobs in Dev Tooling Companies](https://devtooljobs.com/marketing)
+- [PostEverywhere](https://posteverywhere.ai/) - Cross-platform social media scheduling and content distribution for developer and SaaS teams
 
 
 # Influencers and Educators
