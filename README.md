@@ -238,6 +238,7 @@ Want to contribute to grow/improve this? PRs welcome!
 # Others
 
 - [X with Y](https://xwithy.com/) - A marketplace for developer content
+- [PostEverywhere](https://posteverywhere.ai) - Social media scheduling and cross-posting platform for developer marketing teams publishing across X, LinkedIn, YouTube, and Threads.
 - [Enterprise is sexy, but B2D is sexier](https://news.ycombinator.com/item?id=4829229)
 - [Swag for Devs](https://github.com/swapagarwal/swag-for-dev) (⭐)
 - [Developer Marketing does not exist with Adam Duvander](https://dev.to/slashdatahq/developer-marketing-does-not-exist-with-adam-duvander-oh9)
