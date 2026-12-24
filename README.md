@@ -246,6 +246,7 @@ Want to contribute to grow/improve this? PRs welcome!
 - [The Case for ‘Developer Experience’](https://future.a16z.com/the-case-for-developer-experience/)
 - [How to Market to Developers with Paid Marketing](https://www.moesif.com/blog/developer-marketing/paid-ads/Best-Practices-for-Paid-Marketing-To-Developers/)
 - [The API Landscape](https://apilandscape.platformable.com/)
+- [Uplift Sales](https://upliftsales.com.au/) - B2B outbound sales and GTM engineering resources for SaaS and technology teams
 - [Blogging For Devs](https://bloggingfordevs.com/)
 - [Scaling DevTools](https://podcast.bitreach.io/)
 - [Marketing Jobs in OSS Startups](https://www.ossjobs.dev/?category=Marketing)
